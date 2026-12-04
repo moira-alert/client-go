@@ -24,6 +24,10 @@ type APIFeatureFlags struct {
 	// Required: true
 	CelebrationMode *string `json:"celebrationMode"`
 
+	// holiday calendar enabled
+	// Example: false
+	HolidayCalendarEnabled bool `json:"holiday_calendar_enabled,omitempty"`
+
 	// is plotting available
 	// Example: true
 	// Required: true
