@@ -29,6 +29,14 @@ type APIMetricSourceCluster struct {
 	// Required: true
 	ClusterName *string `json:"cluster_name"`
 
+	// grafana datasource id
+	// Example: graphite-prod
+	GrafanaDatasourceID string `json:"grafana_datasource_id,omitempty"`
+
+	// grafana url
+	// Example: https://grafana.example.com
+	GrafanaURL string `json:"grafana_url,omitempty"`
+
 	// metrics ttl
 	// Example: 604800
 	// Required: true

@@ -48,6 +48,10 @@ type DtoSubscription struct {
 	// Example: false
 	IgnoreWarnings bool `json:"ignore_warnings,omitempty"`
 
+	// mute on holidays
+	// Example: false
+	MuteOnHolidays bool `json:"mute_on_holidays,omitempty"`
+
 	// plotting
 	// Required: true
 	Plotting *MoiraPlottingData `json:"plotting"`

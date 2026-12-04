@@ -66,6 +66,10 @@ type MoiraTrigger struct {
 	// Required: true
 	MuteNewMetrics *bool `json:"mute_new_metrics"`
 
+	// mute on holidays
+	// Example: false
+	MuteOnHolidays bool `json:"mute_on_holidays,omitempty"`
+
 	// name
 	// Example: Not enough disk space left
 	// Required: true

@@ -79,6 +79,10 @@ type DtoTriggerNoisiness struct {
 	// Required: true
 	MuteNewMetrics *bool `json:"mute_new_metrics"`
 
+	// Supress events on holidays
+	// Example: false
+	MuteOnHolidays bool `json:"mute_on_holidays,omitempty"`
+
 	// Trigger name
 	// Example: Not enough disk space left
 	// Required: true
